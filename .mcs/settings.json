@@ -1,0 +1,13 @@
+{
+    "Arena.Component.Namespace": "echo_chest",
+    "FirstTabSetting": 0,
+    "ShortItemSettings": [
+        "resource_pack_K3OcrPqn\\ui",
+        "resource_pack_K3OcrPqn\\models",
+        "resource_pack_K3OcrPqn\\textures"
+    ],
+    "Uluru.autoLayerDict": {
+        "echo_chest": false
+    },
+    "Uluru.checkSuspectOldUI": true
+}

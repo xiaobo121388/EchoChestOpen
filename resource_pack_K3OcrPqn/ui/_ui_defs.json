@@ -1,0 +1,7 @@
+{
+    "ui_defs": [
+        "ui/arrisCookingPot.json",
+        "ui/echo_chest.json",
+        "ui/test.json"
+    ]
+}

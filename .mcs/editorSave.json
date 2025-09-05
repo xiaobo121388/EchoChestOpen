@@ -1,0 +1,133 @@
+{
+    "Addon": {
+        "EnchantSetting": {
+            "amplifier": 1
+        },
+        "PackResourceSortData": {
+            "1_design:tileentity_chest": {
+                "createTime": 1756911517.7859402,
+                "modifyTime": 1756911517.7859402
+            }
+        },
+        "PlayerEffectSetting": {
+            "amplifier": 1,
+            "duration": 10
+        },
+        "PresetInstanceTreeData": [
+
+        ]
+    },
+    "UI": {
+        "customPrefabGroupExpand": [
+            "arrisCookingPot",
+            "echo_chest",
+            "netease_container"
+        ],
+        "expandData": {
+            "prefab": {
+                "arrisCookingPot.arrisCookingPotPanel": [
+                    "/netease_prefab_screen",
+                    "/netease_prefab_screen/arrisCookingPotPanel",
+                    "/netease_prefab_screen/arrisCookingPotPanel/root_panel",
+                    "/netease_prefab_screen/arrisCookingPotPanel/root_panel/common_panel",
+                    "/netease_prefab_screen/arrisCookingPotPanel/root_panel/common_panel/bg_image",
+                    "/netease_prefab_screen/arrisCookingPotPanel/root_panel/common_panel/bg_image/cookpot_panel",
+                    "/netease_prefab_screen/arrisCookingPotPanel/root_panel/common_panel/bg_image/cookpot_panel/bg"
+                ],
+                "arrisCookingPot.arrisCookingPotTopHalf": [
+                    "/netease_prefab_screen",
+                    "/netease_prefab_screen/arrisCookingPotTopHalf",
+                    "/netease_prefab_screen/arrisCookingPotTopHalf/cooking_pot",
+                    "/netease_prefab_screen/arrisCookingPotTopHalf/cooking_pot/arrow",
+                    "/netease_prefab_screen/arrisCookingPotTopHalf/cooking_pot/preview",
+                    "/netease_prefab_screen/arrisCookingPotTopHalf/cooking_pot/preview/item",
+                    "/netease_prefab_screen/arrisCookingPotTopHalf/cooking_pot/heat"
+                ],
+                "arrisCookingPot.cookingpot_container_grid": [
+                    "/netease_prefab_screen"
+                ],
+                "arrisCookingPot.cookingpot_grid_item": [
+                    "/netease_prefab_screen",
+                    "/netease_prefab_screen/cookingpot_grid_item"
+                ],
+                "arrisCookingPot.recipeItem": [
+                    "/netease_prefab_screen",
+                    "/netease_prefab_screen/recipeItem"
+                ],
+                "echo_chest.echo_chest_bottle": [
+                    "/netease_prefab_screen"
+                ],
+                "echo_chest.echo_chest_container_grid": [
+                    "/netease_prefab_screen"
+                ],
+                "echo_chest.echo_chest_grid_item": [
+                    "/netease_prefab_screen"
+                ],
+                "echo_chest.echo_chest_main": [
+                    "/netease_prefab_screen",
+                    "/netease_prefab_screen/echo_chest_main",
+                    "/netease_prefab_screen/echo_chest_main/root_panel",
+                    "/netease_prefab_screen/echo_chest_main/root_panel/common_panel",
+                    "/netease_prefab_screen/echo_chest_main/root_panel/common_panel/bg_image",
+                    "/netease_prefab_screen/echo_chest_main/root_panel/common_panel/bg_image/echo_chest",
+                    "/netease_prefab_screen/echo_chest_main/root_panel/common_panel/bg_image/echo_chest/progress_bar"
+                ],
+                "netease_container.custom_grid_item": [
+                    "/netease_prefab_screen"
+                ],
+                "netease_container.netease_custom_container_grid": [
+                    "/netease_prefab_screen"
+                ],
+                "netease_container.netease_custom_container_panel": [
+                    "/netease_prefab_screen",
+                    "/netease_prefab_screen/netease_custom_container_panel",
+                    "/netease_prefab_screen/netease_custom_container_panel/root_panel",
+                    "/netease_prefab_screen/netease_custom_container_panel/root_panel/common_panel",
+                    "/netease_prefab_screen/netease_custom_container_panel/root_panel/common_panel/bg_image",
+                    "/netease_prefab_screen/netease_custom_container_panel/root_panel/common_panel/bg_image/chest_panel"
+                ],
+                "netease_container.netease_drop_container_grid": [
+                    "/netease_prefab_screen"
+                ],
+                "netease_container.test_collection": [
+                    "/netease_prefab_screen",
+                    "/netease_prefab_screen/test_collection"
+                ]
+            },
+            "screen": {
+                "D:\\MCStudioDownload\\work\\467359395@qq.com\\Cpp\\AddOn\\ef9eeb1abba446b7810e3abf2b3cc84b\\resource_pack_K3OcrPqn\\ui\\arrisCookingPot.json": [
+
+                ],
+                "D:\\MCStudioDownload\\work\\467359395@qq.com\\Cpp\\AddOn\\ef9eeb1abba446b7810e3abf2b3cc84b\\resource_pack_K3OcrPqn\\ui\\echo_chest.json": [
+                    "/EchoChestMain",
+                    "/EchoChestMain/variables_button_mappings_and_controls",
+                    "/EchoChestMain/variables_button_mappings_and_controls/safezone_screen_matrix",
+                    "/EchoChestMain/variables_button_mappings_and_controls/safezone_screen_matrix/inner_matrix",
+                    "/EchoChestMain/variables_button_mappings_and_controls/safezone_screen_matrix/inner_matrix/safezone_screen_panel",
+                    "/EchoChestMain/variables_button_mappings_and_controls/safezone_screen_matrix/inner_matrix/safezone_screen_panel/root_screen_panel",
+                    "/EchoChestMain/variables_button_mappings_and_controls/safezone_screen_matrix/inner_matrix/safezone_screen_panel/root_screen_panel/root_panel",
+                    "/EchoChestMain/variables_button_mappings_and_controls/safezone_screen_matrix/inner_matrix/safezone_screen_panel/root_screen_panel/root_panel/common_panel",
+                    "/EchoChestMain/variables_button_mappings_and_controls/safezone_screen_matrix/inner_matrix/safezone_screen_panel/additional_screen_content",
+                    "/EchoChestMain/variables_button_mappings_and_controls/safezone_screen_matrix/inner_matrix/safezone_screen_panel/additional_screen_content/classic_stack_splitting_overlay",
+                    "/EchoChestMain/variables_button_mappings_and_controls/safezone_screen_matrix/inner_matrix/safezone_screen_panel/additional_screen_content/classic_stack_splitting_overlay/stack_splitting_bar",
+                    "/EchoChestMain/variables_button_mappings_and_controls/safezone_screen_matrix/inner_matrix/safezone_screen_panel/additional_screen_content/classic_stack_splitting_overlay/stack_splitting_bar/progressive_right_side",
+                    "/EchoChestMain/variables_button_mappings_and_controls/safezone_screen_matrix/inner_matrix/safezone_screen_panel/additional_screen_content/classic_stack_splitting_overlay/stack_splitting_bar/progressive_right_side/stack_progress_bar_down"
+                ],
+                "D:\\MCStudioDownload\\work\\467359395@qq.com\\Cpp\\AddOn\\ef9eeb1abba446b7810e3abf2b3cc84b\\resource_pack_K3OcrPqn\\ui\\test.json": [
+                    "/netease_custom_container_screen",
+                    "/netease_custom_container_screen/variables_button_mappings_and_controls",
+                    "/netease_custom_container_screen/variables_button_mappings_and_controls/safezone_screen_matrix",
+                    "/netease_custom_container_screen/variables_button_mappings_and_controls/safezone_screen_matrix/inner_matrix",
+                    "/netease_custom_container_screen/variables_button_mappings_and_controls/safezone_screen_matrix/inner_matrix/safezone_screen_panel",
+                    "/netease_custom_container_screen/variables_button_mappings_and_controls/safezone_screen_matrix/inner_matrix/safezone_screen_panel/root_screen_panel",
+                    "/netease_custom_container_screen/variables_button_mappings_and_controls/safezone_screen_matrix/inner_matrix/safezone_screen_panel/root_screen_panel/container_gamepad_helpers",
+                    "/netease_custom_container_screen/variables_button_mappings_and_controls/safezone_screen_matrix/inner_matrix/safezone_screen_panel/root_screen_panel/container_gamepad_helpers/buttons",
+                    "/netease_custom_container_screen/variables_button_mappings_and_controls/safezone_screen_matrix/inner_matrix/safezone_screen_panel/root_screen_panel/root_panel",
+                    "/netease_custom_container_screen/variables_button_mappings_and_controls/safezone_screen_matrix/inner_matrix/safezone_screen_panel/root_screen_panel/root_panel/common_panel",
+                    "/netease_custom_container_screen/variables_button_mappings_and_controls/safezone_screen_matrix/inner_matrix/safezone_screen_panel/root_screen_panel/root_panel/common_panel/bg_image",
+                    "/netease_custom_container_screen/variables_button_mappings_and_controls/safezone_screen_matrix/inner_matrix/safezone_screen_panel/root_screen_panel/root_panel/common_panel/bg_image/chest_panel"
+                ]
+            }
+        }
+    }
+}

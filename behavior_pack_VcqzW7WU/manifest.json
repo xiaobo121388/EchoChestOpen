@@ -1,0 +1,27 @@
+{
+    "format_version": 1,
+    "header": {
+        "min_engine_version": [
+            1,
+            18,
+            0
+        ],
+        "uuid": "f0c4994b-0511-4fff-b70e-9c02d70ba123",
+        "version": [
+            0,
+            0,
+            1
+        ]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "49a453a7-31b1-4e50-8c8c-7ad10dd2e3be",
+            "version": [
+                0,
+                0,
+                1
+            ]
+        }
+    ]
+}
