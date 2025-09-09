@@ -7,6 +7,14 @@
             "1_design:tileentity_chest": {
                 "createTime": 1756911517.7859402,
                 "modifyTime": 1756911517.7859402
+            },
+            "1_echo_chest:echo_chest": {
+                "createTime": 1757248328.7768338,
+                "modifyTime": 1757248328.7768338
+            },
+            "4_echo_chest:echo_chest": {
+                "createTime": 1757248328.7768338,
+                "modifyTime": 1757250883.1668067
             }
         },
         "PlayerEffectSetting": {

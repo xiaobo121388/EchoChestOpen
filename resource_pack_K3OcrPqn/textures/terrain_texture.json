@@ -1,0 +1,9 @@
+{
+    "resource_pack_name": "vanilla",
+    "texture_data": {
+        "echo_chest:echo_chest_item": {
+            "textures": "textures/blocks/echo_chest_item"
+        }
+    },
+    "texture_name": "atlas.terrain"
+}

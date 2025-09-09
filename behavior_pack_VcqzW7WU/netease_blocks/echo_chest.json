@@ -2,11 +2,6 @@
     "format_version": "1.10.0",
     "minecraft:block": {
         "components": {
-            "netease:block_container": {
-				"custom_description": "回声箱子",
-				"screen_name": "echo_chest.EchoChestMain",
-				"container_size": 25
-			},
             "minecraft:block_light_absorption": {
                 "value": 0
             },
@@ -22,19 +17,58 @@
             "minecraft:map_color": {
                 "color": "#5d5d5d"
             },
+            "netease:block_container": {
+                "container_size": 25,
+                "custom_description": "回声箱子",
+                "hopper": {
+                    "input": true,
+                    "input_slot": [
+                        {
+                            "face": 1,
+                            "slot": [
+                                0,
+                                23
+                            ]
+                        },
+                        {
+                            "face": 2,
+                            "slot": [
+                                24
+                            ]
+                        },
+                        {
+                            "face": 3,
+                            "slot": [
+                                24
+                            ]
+                        },
+                        {
+                            "face": 4,
+                            "slot": [
+                                24
+                            ]
+                        },
+                        {
+                            "face": 5,
+                            "slot": [
+                                24
+                            ]
+                        }
+                    ],
+                    "output": true
+                },
+                "screen_name": "echo_chest.EchoChestMain"
+            },
             "netease:block_entity": {
                 "client_tick": false,
                 "movable": true,
                 "tick": true
             },
+            "netease:custom_tips": {
+                "value": "§6可以自动收集周围半径8格掉落物与经验并将其存入箱子中"
+            },
             "netease:face_directional": {
                 "type": "direction"
-            },
-            "netease:listen_block_remove": {
-                "value": true
-            },
-            "netease:neighborchanged_sendto_script": {
-                "value": true
             },
             "netease:render_layer": {
                 "value": "alpha"
@@ -49,8 +83,8 @@
             }
         },
         "description": {
-            "identifier": "echo_chest:echo_chest",
             "base_block": "netease_container",
+            "identifier": "echo_chest:echo_chest",
             "register_to_creative_menu": true
         }
     }

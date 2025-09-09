@@ -27,7 +27,7 @@
 					],
 					"transitions": [
 						{
-							"default": "query.any_animation_finished"
+							"default": "variable.mod_states"
 						}
 					]
 				}

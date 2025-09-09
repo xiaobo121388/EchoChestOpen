@@ -1,15 +1,16 @@
 {
-  "format_version": [
-    1,
-    1,
-    0
-  ],
- "echo_chest:echo_chest": {
-    "sound": "sculk",
-    "netease_model": "geometry.echo_chest",
-    "client_entity": {
-      "identifier": "echo_chest:echo_chest",
-      "hand_model_use_client_entity": true
-    }
-  }
+    "echo_chest:echo_chest": {
+        "client_entity": {
+            "block_icon": "echo_chest:echo_chest_item",
+            "destroyed_textures": "echo_chest:echo_chest_item",
+            "hand_model_use_client_entity": true,
+            "identifier": "echo_chest:echo_chest"
+        },
+        "sound": "sculk"
+    },
+    "format_version": [
+        1,
+        1,
+        0
+    ]
 }
