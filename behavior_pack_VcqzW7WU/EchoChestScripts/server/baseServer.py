@@ -31,4 +31,4 @@ class BaseServer(ServerSystem):
         getattr(self, args["funcName"])(args["funcArgs"])
 
     def CallClient(self, playerId, funcName, funcArgs):
-        self.NotifyToClient(playerId, "ServerEvent", {"funcName": funcName, "funcArgs": funcArgs})
+            self.NotifyToClient(playerId, "ServerEvent", {"funcName": funcName, "funcArgs": funcArgs})

@@ -5,7 +5,7 @@
   "Versions": null,
   "JavaType": 8,
   "Name": "回声箱子",
-  "UpdateTime": "2025-09-08T20:39:43.8282305+08:00",
+  "UpdateTime": "2025-09-10T13:41:29.2171931+08:00",
   "IconName": "",
   "Md5": null,
   "CloudMd5": null,
@@ -52,7 +52,7 @@
   "TestExperimentalModding": false,
   "TestStartWithMap": false,
   "SelectComponents": [
-    "31822dcbe52e4f1fae42667540f5e1f3",
+    "bd78cdffa8024aa99d92562457035865",
     "ef9eeb1abba446b7810e3abf2b3cc84b"
   ],
   "isSlim": false,

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-
+import math
 from .. import modConfig
 from baseClient import (
     BaseClient, Listen, CF, LID, PID, clientApi
@@ -20,6 +20,7 @@ class ClientListen(BaseClient):
         self.exp = 0
         self.OpenTime = {}
         self.ListenForEvent(modConfig.MOD_NAME, modConfig.SERVER_SYSTEM, "SetChestMolang", self, self.SetChestMolang)
+        self.ListenForEvent(modConfig.MOD_NAME, modConfig.SERVER_SYSTEM, "PlayTpEffect", self, self.PlayTpEffect)
     @Listen("ClientBlockUseEvent")
     def ClientBlockUseEvent(self, args):
         """玩家使用方块时触发"""
@@ -53,20 +54,49 @@ class ClientListen(BaseClient):
         if self.OpenTime.get(pos, 0) < 0.25 and states == 0:
             return
         if states == 1:
-            print("SetChestMolang", args)
             self.OpenTime[pos] = 0.0
-            comp = CF.CreateParticleSystem(None)
-            parId = comp.Create("minecraft:sculk_charge_particle")
-            comp.BindEntity(parId, PID, "", (0, 0, 0), (0, 0, 0))
-            comp.SetVariable(parId, "variable.direction.x", float(pos[0])) 
-            comp.SetVariable(parId, "variable.direction.y", float(pos[1])) 
-            comp.SetVariable(parId, "variable.direction.z", float(pos[2]))
-            comp.SetVariable(parId, "variable.x", float(pos[0])) 
-            comp.SetVariable(parId, "variable.y", float(pos[1])) 
-            comp.SetVariable(parId, "variable.z", float(pos[2]))
-            comp.SetVariable(parId, "variable.rotation", 0.0)
         block_comp = CF.CreateBlockInfo(LID)
         block_comp.SetBlockEntityMolangValue(pos, "variable.mod_states", float(states))
+    @staticmethod
+    def calc_unit_vector(from_pos, to_pos):
+        """
+        计算 from_pos 指向 to_pos 的单位向量
+        :param from_pos: (x1, y1, z1)
+        :param to_pos: (x2, y2, z2)
+        :return: 单位向量 (dx, dy, dz)
+        """
+        dx = to_pos[0] - from_pos[0]
+        dy = to_pos[1] - from_pos[1]
+        dz = to_pos[2] - from_pos[2]
+        length = math.sqrt(dx*dx + dy*dy + dz*dz)
+        if length == 0:
+            return (0.0, 0.0, 0.0)
+        return (dx/length, dy/length, dz/length)
+    @staticmethod
+    def calc_distance(from_pos, to_pos):
+        """
+        计算 from_pos 到 to_pos 的距离
+        :param from_pos: (x1, y1, z1)
+        :param to_pos: (x2, y2, z2)
+        :return: 距离（float）
+        """
+        dx = to_pos[0] - from_pos[0]
+        dy = to_pos[1] - from_pos[1]
+        dz = to_pos[2] - from_pos[2]
+        return math.sqrt(dx*dx + dy*dy + dz*dz)
+    def PlayTpEffect(self, args):   
+        from_pos = args["from"]
+        to_pos = args["to"]
+        distance = self.calc_distance(from_pos, to_pos)
+        speed = distance / 0.5  # 假设粒子在0.5秒内到达目标位置
+        unit_vector = self.calc_unit_vector(from_pos, to_pos)
+        Particlecomp = CF.CreateParticleSystem(None)
+        parId = Particlecomp.Create("echo_chest:sculk_charge_particle")
+        Particlecomp.SetPos(parId,from_pos)
+        Particlecomp.SetVariable(parId, "variable.x", float(unit_vector[0])) 
+        Particlecomp.SetVariable(parId, "variable.speed", float(speed)) 
+        Particlecomp.SetVariable(parId, "variable.y", float(unit_vector[1])) 
+        Particlecomp.SetVariable(parId, "variable.z", float(unit_vector[2]))
     def Update(self):
         for pos in self.OpenTime:
             self.OpenTime[pos] += 0.3333

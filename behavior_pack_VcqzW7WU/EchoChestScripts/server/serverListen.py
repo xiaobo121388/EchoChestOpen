@@ -62,7 +62,9 @@ class ServerListen(BaseServer):
         if not (itemDict and itemDict["newItemName"] == "minecraft:glass_bottle" and itemDict["newAuxValue"] == 0):
             args["cancel"] = True
 
-
+    def TpEffect(self, entity, pos):
+        entityPos = CF.CreatePos(entity).GetPos()
+        self.BroadcastToAllClient("PlayTpEffect", {"from": entityPos, "to": pos, "entity": entity})
     @Listen("ServerBlockEntityTickEvent")
     def ServerBlockEntityTickEvent(self, args):
         blockName = args["blockName"]
@@ -104,6 +106,7 @@ class ServerListen(BaseServer):
                         exData["exp"] = {"__type__": 3, "__value__": orb_ex}
                         all_ex = exData["exp"]["__value__"]
                     blockEntitycomp.SetBlockEntityData(dimension, pos, blockEntityData)
+                    self.TpEffect(entity, (pos[0]+0.5, pos[1], pos[2]+0.5))
                     self.DestroyEntity(entity)
             elif eid_type == "minecraft:item":
                 self.BroadcastToAllClient("SetChestMolang",{"pos":pos,"states":1})
@@ -154,6 +157,7 @@ class ServerListen(BaseServer):
                     itemDict["count"] = itemCount
                     print 1
                     CF.CreateItem(LID).SpawnItemToContainer(itemDict, i, pos, dimension)
+                    self.TpEffect(entity, (pos[0]+0.5, pos[1], pos[2]+0.5))
                     self.DestroyEntity(entity)
                 return True
             if can_merge(itemDict, boxItemDict):
@@ -167,6 +171,7 @@ class ServerListen(BaseServer):
                     CF.CreateItem(LID).SpawnItemToContainer(boxItemDict, i, pos, dimension)
                     itemCount -= to_add
                     if itemCount == 0:
+                        self.TpEffect(entity, (pos[0]+0.5, pos[1], pos[2]+0.5))
                         self.DestroyEntity(entity)
                         return True
         # 如果还有剩余，尝试放到空格
@@ -176,6 +181,7 @@ class ServerListen(BaseServer):
                 itemDict["count"] = itemCount
                 print 3
                 CF.CreateItem(LID).SpawnItemToContainer(itemDict, i, pos, dimension)
+                self.TpEffect(entity, (pos[0]+0.5, pos[1], pos[2]+0.5))
                 self.DestroyEntity(entity)
                 return True
         # 如果走到这里，说明箱子已满且无法合并，物品无法放入，实体换新
