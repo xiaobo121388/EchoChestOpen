@@ -29,8 +29,8 @@ class ServerListen(BaseServer):
         print("ItemPullOutCustomContainerServerEvent", args)
         collectionName = args["collectionName"]
         collectionIndex = args["collectionIndex"]
-        # if collectionName != "回声箱子":
-        #     return
+        if collectionName != "回声箱子":
+            return
         if collectionIndex == 24:
             args["cancel"] = True
     @Listen("ItemPushInCustomContainerServerEvent")
@@ -39,8 +39,8 @@ class ServerListen(BaseServer):
         print("ItemPushInCustomContainerServerEvent", args)
         collectionName = args["collectionName"]
         collectionIndex = args["collectionIndex"]
-        # if collectionName != "回声箱子":
-        #     return
+        if collectionName != "回声箱子":
+            return
         if collectionIndex != 24:
             return
         itemDict = args["itemDict"]
@@ -53,8 +53,8 @@ class ServerListen(BaseServer):
         print("PlayerTryPutCustomContainerItemServerEvent", args)
         collectionName = args["collectionName"]
         collectionIndex = args["collectionIndex"]
-        # if collectionName != "回声箱子":
-        #     return
+        if collectionName != "回声箱子":
+            return
         if collectionIndex != 24:
             return
         itemDict = args["itemDict"]

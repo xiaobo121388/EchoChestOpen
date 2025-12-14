@@ -5,7 +5,11 @@
 			"loop": true,
 			"bones": {
 				"root": {
-					"scale": ["variable.mod_invert == 0.0 ? 1.0 : variable.mod_invert", 1.0, 1.0]
+					"scale": [
+						"variable.mod_invert == 0.0 ? 1.0 : variable.mod_invert",
+						1.0,
+						1.0
+					]
 				}
 			}
 		},
@@ -15,8 +19,16 @@
 			"bones": {
 				"up": {
 					"rotation": {
-						"0.0": [0, 0, 0],
-						"0.25": [-90, 0, 0]
+						"0.0": [
+							0,
+							0,
+							0
+						],
+						"0.25": [
+							-90,
+							0,
+							0
+						]
 					}
 				}
 			}
@@ -27,8 +39,16 @@
 			"bones": {
 				"up": {
 					"rotation": {
-						"0.0": [-90, 0, 0],
-						"0.25": [0, 0, 0]
+						"0.0": [
+							-90,
+							0,
+							0
+						],
+						"0.25": [
+							0,
+							0,
+							0
+						]
 					}
 				}
 			}
@@ -37,7 +57,11 @@
 			"loop": true,
 			"bones": {
 				"root": {
-					"position": [-8, 0, 8]
+					"position": [
+						-8,
+						0,
+						8
+					]
 				}
 			}
 		},
@@ -45,7 +69,11 @@
 			"loop": true,
 			"bones": {
 				"root": {
-					"rotation": [0, "variable.mod_rotation * 90", 0]
+					"rotation": [
+						0,
+						"variable.mod_rotation * 90",
+						0
+					]
 				}
 			}
 		}

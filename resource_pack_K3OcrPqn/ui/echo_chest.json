@@ -10,7 +10,7 @@
                 "requires": "$desktop_screen"
             },
             {
-                "$screen_content": "netease_container_pocket.echo_chest_main",
+                "$screen_content": "echo_chest.echo_chest_main",
                 "requires": "$pocket_screen"
             }
         ]

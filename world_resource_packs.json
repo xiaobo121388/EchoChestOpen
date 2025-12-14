@@ -1,11 +1,11 @@
 [
-    {
-        "pack_id": "8fc8d63f-8398-4184-ab46-a3e83f53f66b",
-        "type": "Addon",
-        "version": [
-            0,
-            0,
-            1
-        ]
-    }
+  {
+    "pack_id": "8fc8d63f-8398-4184-ab46-a3e83f53f66b",
+    "type": "Addon",
+    "version": [
+      0,
+      0,
+      2
+    ]
+  }
 ]

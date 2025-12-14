@@ -1,0 +1,23 @@
+{
+    "format_version": "1.20.20",
+    "sound_definitions": {
+        "music.chestclosed2": {
+            "__use_legacy_max_distance": "true",
+            "category": "music",
+            "max_distance": null,
+            "min_distance": null,
+            "sounds": [
+                "sounds/random/chestclosed"
+            ]
+        },
+        "music.chestopen2": {
+            "__use_legacy_max_distance": "true",
+            "category": "music",
+            "max_distance": null,
+            "min_distance": null,
+            "sounds": [
+                "sounds/random/chestopen"
+            ]
+        },
+    }
+}

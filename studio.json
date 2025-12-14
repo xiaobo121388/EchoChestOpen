@@ -1,15 +1,15 @@
 {
   "Source": "空白附加包",
   "CreateVersion": "3.4.0.71306",
-  "EditVersion": "3.4.0.71306",
+  "EditVersion": "3.5.0.95544",
   "OldEditCount": 0,
-  "NewEditCount": 9,
+  "NewEditCount": 10,
   "OldComponents": [],
   "Account": "467359395@qq.com",
   "UserName": "小波",
   "UserId": "13278",
   "Id": "ef9eeb1abba446b7810e3abf2b3cc84b",
-  "EditType": 4,
+  "EditType": 2,
   "IsMap": false,
   "CreateNew": true,
   "CodeEnable": false,
@@ -35,7 +35,7 @@
   "EditMaterialPaths": [],
   "EditLogFilePath": "D:\\MCStudioDownload\\work\\editor\\edit.log",
   "ServerName": "EXPR",
-  "StudioPort": 12772,
+  "StudioPort": 12098,
   "DCWebUrl": "https://x19apigatewayexpr.nie.netease.com",
   "ShowGuide": false,
   "AssertCacheDir": "D:\\MCStudioDownload\\EngineAssert",
@@ -44,6 +44,6 @@
   "StudioTempPath": "D:\\MCStudioDownload\\temp\\editorTemp",
   "EditorResourcePackPath": "D:\\mc studio\\MCStudio\\data\\inner_res",
   "EditDate": 1756893104,
-  "EditDuration": 90657,
-  "TestDuration": 114367
+  "EditDuration": 91160,
+  "TestDuration": 123124
 }

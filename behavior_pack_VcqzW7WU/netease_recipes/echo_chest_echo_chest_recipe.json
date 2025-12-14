@@ -1,0 +1,41 @@
+{
+    "format_version": "1.20.10",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "echo_chest:echo_chest_recipe"
+        },
+        "key": {
+            "E": {
+                "data": 0,
+                "item": "minecraft:echo_shard"
+            },
+            "H": {
+                "data": 0,
+                "item": "minecraft:deepslate_bricks"
+            },
+            "I": {
+                "data": 0,
+                "item": "minecraft:deepslate"
+            }
+        },
+        "pattern": [
+            "IHI",
+            "HEH",
+            "IHI"
+        ],
+        "result": {
+            "count": 1,
+            "data": 0,
+            "item": "echo_chest:echo_chest"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "unlock": [
+            {
+                "data": 0,
+                "item": "minecraft:echo_shard"
+            }
+        ]
+    }
+}

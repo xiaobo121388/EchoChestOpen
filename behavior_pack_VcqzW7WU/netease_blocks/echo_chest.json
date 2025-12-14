@@ -84,6 +84,7 @@
         },
         "description": {
             "base_block": "netease_container",
+            "category": "items",
             "identifier": "echo_chest:echo_chest",
             "register_to_creative_menu": true
         }

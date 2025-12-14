@@ -45,6 +45,7 @@ class ClientListen(BaseClient):
         self.isPlayerOpening[self.OpenChestPos] = False
         self.SetChestMolang({"pos":self.OpenChestPos,"states":0})
         self.uiNode = None
+        CF.CreateCustomAudio(LID).PlayCustomMusic("random.chestclosed", (0,0,0), 1, 1, False, PID)
         self.CallServer("NotifyCloseChest", {"pos":self.OpenChestPos,"pid":PID})
     def SetChestMolang(self, args):
         pos = args["pos"]
@@ -54,6 +55,7 @@ class ClientListen(BaseClient):
         if self.OpenTime.get(pos, 0) < 0.25 and states == 0:
             return
         if states == 1:
+            CF.CreateCustomAudio(LID).PlayCustomMusic("random.chestopen", pos, 1, 1, False, None)
             self.OpenTime[pos] = 0.0
         block_comp = CF.CreateBlockInfo(LID)
         block_comp.SetBlockEntityMolangValue(pos, "variable.mod_states", float(states))
